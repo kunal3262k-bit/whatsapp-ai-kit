@@ -15,7 +15,7 @@ import {
 } from '../lib/outreach';
 
 const GOAL = 30000;
-const LIST_KEY = 'akra-outreach-list';
+const LIST_KEY = 'akra-outreach-list-v3';
 const TRACK_KEY = 'akra-outreach-track';
 const ADV_KEY = 'akra-outreach-advances';
 
@@ -214,7 +214,20 @@ export default function OutreachBoard() {
         {/* Business list */}
         <aside className="rounded-xl border border-zinc-800 bg-zinc-900/60 p-3">
           <div className="flex items-center justify-between">
-            <h2 className="text-sm font-semibold text-zinc-200">Businesses ({biz.length})</h2>
+            <div>
+              <h2 className="text-sm font-semibold text-zinc-200">Businesses ({biz.length})</h2>
+              <button
+                type="button"
+                onClick={() => {
+                  localStorage.removeItem(LIST_KEY);
+                  setBiz(SEED_BUSINESSES);
+                  setIdx(0);
+                }}
+                className="text-[11px] text-brand hover:underline"
+              >
+                Reset to Tier-2 Default (109)
+              </button>
+            </div>
             <span className="text-xs text-zinc-500">
               {Object.values(track).filter((t) => t.status && t.status !== 'new').length} touched
             </span>
