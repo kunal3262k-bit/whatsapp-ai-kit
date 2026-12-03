@@ -6,9 +6,11 @@ import Nav from '../components/Nav';
 import Footer from '../components/Footer';
 import CountryModal from '../components/CountryModal';
 import MobileCta from '../components/MobileCta';
+import JsonLd from '../components/JsonLd';
 import { AppProvider } from '../components/AppProvider';
 import { dictionaries } from '../lib/i18n';
 import { getCountry, isLocale, isRtl, isCountryCode } from '../lib/countries';
+import { rootStructuredData, SITE_URL } from '../lib/structured-data';
 
 const sans = Inter({
   subsets: ['latin'],
@@ -22,12 +24,40 @@ const mono = JetBrains_Mono({
   display: 'swap',
 });
 
-const meta = dictionaries.en.meta;
+export function generateMetadata(): Metadata {
+  const cookieStore = cookies();
+  const headerStore = headers();
 
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-};
+  const chosen = cookieStore.get('akra_country')?.value;
+  const detected = headerStore.get('x-akra-country');
+  const country = getCountry(chosen || detected);
+  const preferred = cookieStore.get('akra_locale')?.value;
+  const locale =
+    isLocale(preferred) && country.locales.includes(preferred) ? preferred : country.locale;
+  const meta = dictionaries[locale].meta;
+
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: { default: meta.title, template: '%s · Akra AI' },
+    description: meta.description,
+    applicationName: 'Akra AI',
+    alternates: { canonical: '/' },
+    openGraph: {
+      type: 'website',
+      siteName: 'Akra AI',
+      title: meta.title,
+      description: meta.description,
+      url: '/',
+      locale,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: meta.title,
+      description: meta.description,
+    },
+    robots: { index: true, follow: true },
+  };
+}
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const cookieStore = cookies();
@@ -48,6 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang={locale} dir={dir} className={`${sans.variable} ${mono.variable}`}>
       <body className="font-sans">
+        <JsonLd data={rootStructuredData} />
         <AppProvider
           initialCountry={country.code}
           initialLocale={locale}

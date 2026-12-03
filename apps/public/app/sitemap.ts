@@ -1,10 +1,11 @@
 import type { MetadataRoute } from 'next';
+import { SITE_URL } from '../lib/structured-data';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
+  const now = new Date();
   return [
-    { url: `${baseUrl}/`, priority: 1 },
-    { url: `${baseUrl}/offer`, priority: 0.8 },
-    { url: `${baseUrl}/demo`, priority: 0.6 },
+    { url: `${SITE_URL}/`, lastModified: now, changeFrequency: 'weekly', priority: 1 },
+    { url: `${SITE_URL}/offer`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/demo`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
   ];
 }

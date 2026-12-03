@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Akra AI — Assistente de vendas com IA no WhatsApp | Pague uma vez, sem mensalidade",
-    "description": "Assistente de IA no WhatsApp que recebe, qualifica e responde clientes 24/7, e avisa você na hora pelo WhatsApp. Configuração única, sem assinaturas, entregue no mesmo dia. Funciona no mundo todo."
+    "title": "Akra AI — Assistente de IA no WhatsApp para serviços e ofícios",
+    "description": "Encanadores, eletricistas, HVAC, limpeza, controle de pragas: o Akra responde as chamadas e mensagens que você não consegue atender, qualifica o serviço e avisa você na hora. Configuração única, entrega no mesmo dia, com um plano de cuidado mensal opcional."
   },
   "common": {
     "whatsappCta": "Falar no WhatsApp com a demo ao vivo",
@@ -10,7 +10,7 @@
     "mostPopular": "Mais popular",
     "oneTime": "configuração única",
     "delivery": "Entrega",
-    "payOnce": "Pague uma vez. Sem mensalidade. Nunca.",
+    "payOnce": "Configuração única, sua para sempre. Plano de cuidado só se quiser.",
     "language": "Idioma",
     "country": "País"
   },
@@ -24,10 +24,10 @@
   "hero": {
     "badge": "Assistente de vendas com IA no WhatsApp",
     "headline": "Seu assistente de vendas com IA no WhatsApp",
-    "headline2": "Pague uma vez. Sem mensalidade. Entregue no mesmo dia. Funciona no mundo todo.",
-    "sub": "Recebe os clientes, qualifica leads, responde perguntas e avisa você na hora pelo WhatsApp. Configuração única. Sem assinaturas.",
+    "headline2": "Enquanto você está no trabalho, o Akra responde as chamadas e mensagens que você não consegue atender.",
+    "sub": "Recebe o cliente, qualifica o serviço, responde suas perguntas frequentes e avisa você na hora, para você ser sempre o primeiro a responder. Configuração única, entrega no mesmo dia, com um plano de cuidado mensal só se quiser.",
     "ctaSecondary": "Testar a demo ao vivo",
-    "trust": "Sem mensalidade · Entrega no mesmo dia · Funciona no seu próprio número"
+    "trust": "Configuração única · Entrega no mesmo dia · Funciona no seu próprio número · Plano de cuidado opcional"
   },
   "social": {
     "text": "Usado por clínicas, coaches, imobiliárias, salões, agências e negócios online no mundo todo"
@@ -50,11 +50,11 @@
   },
   "pricing": {
     "eyebrow": "Preços",
-    "title": "Preço simples, pagamento único",
-    "subtitle": "Escolha o pacote ideal. Um pagamento, sem assinaturas, e um sistema que funciona — ou consertamos de graça.",
+    "title": "Configuração única. Cuidado só se quiser.",
+    "subtitle": "Escolha o pacote ideal. A configuração é um pagamento único — sua para sempre. Um pequeno plano de cuidado mensal mantém seu assistente hospedado, monitorado e melhorando; cancele quando quiser e fique com cada lead.",
     "cta": "Falar no WhatsApp com a demo ao vivo",
     "faqNote": "Preços exibidos em {{currency}}. O orçamento final é confirmado no WhatsApp.",
-    "guarantee": "Se não captar leads reais nos primeiros 7 dias, devolvemos o dinheiro ou consertamos de graça.",
+    "guarantee": "Garantia de 7 dias: se não fizer o que combinamos, consertamos de graça ou devolvemos a configuração.",
     "popular": "Mais popular",
     "tiers": {
       "starter": {
@@ -106,12 +106,12 @@
   "comparison": {
     "eyebrow": "Por que Akra",
     "title": "Pagamento único vs. ferramentas mensais",
-    "subtitle": "A maioria das plataformas de chatbot cobra todo mês, para sempre. Nós montamos uma vez, no seu número.",
+    "subtitle": "A maioria das plataformas de chatbot cobra todo mês, para sempre. Montamos uma vez, no seu próprio número — seu assistente e seus dados são seus.",
     "akra": "Akra AI",
     "official": "Ferramentas oficiais / SaaS",
     "rows": [
       { "label": "Modelo de preço", "akra": "Taxa única de configuração", "official": "Assinatura mensal recorrente" },
-      { "label": "Custo mensal após a configuração", "akra": "Sem mensalidade", "official": "Você continua pagando todo mês" },
+      { "label": "Custo mensal após a configuração", "akra": "Só plano de cuidado opcional", "official": "Você continua pagando todo mês" },
       { "label": "Tempo para entrar no ar", "akra": "No mesmo dia (4–12 horas)", "official": "Dias a semanas + aprovação" },
       { "label": "Aprovação da WhatsApp Business API", "akra": "Não é necessária", "official": "Necessária" },
       { "label": "Roda no seu número atual", "akra": "Sim", "official": "Muitas vezes um número novo" },
@@ -129,14 +129,14 @@
       { "q": "Preciso de um número novo de WhatsApp?", "a": "Não. Configuramos em um número que você já usa, ou em um novo se preferir manter separado." },
       { "q": "Qual a velocidade de entrega?", "a": "Starter em 12 horas, Pro em 8 horas, Premium em 4–6 horas — depois de recebermos os dados do seu negócio." },
       { "q": "Quais idiomas são suportados?", "a": "Qualquer idioma que seus clientes escreverem, incluindo inglês, hindi, árabe, espanhol, português e hinglish." },
-      { "q": "Existe alguma mensalidade?", "a": "Não. Você paga uma vez pela configuração. Não há assinaturas nem cobrança por mensagem." },
+      { "q": "Existe alguma mensalidade?", "a": "A configuração é um pagamento único e é sua. Para mantê-la hospedada, monitorada e melhorando, oferecemos um pequeno plano de cuidado mensal (a partir de ₹2.000/mês) — é opcional e você pode cancelar quando quiser sem perder sua configuração nem seus leads." },
       { "q": "E se não funcionar para o meu negócio?", "a": "Se não captar leads reais nos primeiros 7 dias, devolvemos o dinheiro ou consertamos de graça. Garantimos um sistema que funciona." },
       { "q": "Vocês atendem o meu setor?", "a": "Sim. É totalmente orientado por configuração — clínicas, imobiliárias, salões, academias, cursos, agências, e-commerce e mais." }
     ]
   },
   "finalCta": {
     "title": "Pronto para parar de perder leads?",
-    "body": "Fale com a gente agora — mostramos uma demo ao vivo no WhatsApp e configuramos seu assistente no mesmo dia.",
+    "body": "Fale com a gente agora — mostramos uma demo ao vivo e colocamos um assistente no seu WhatsApp no mesmo dia. Configuração única, plano de cuidado só se quiser.",
     "cta": "Falar no WhatsApp com a demo ao vivo"
   },
   "footer": {

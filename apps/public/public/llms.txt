@@ -1,0 +1,25 @@
+# Akra AI
+
+> Akra AI builds custom AI WhatsApp assistants for home services and trades — plumbers, electricians, HVAC/AC, cleaning, pest control, painters, carpenters and appliance repair. The assistant answers the calls and messages a business misses, greets the customer, qualifies the job, answers FAQs, and alerts the owner instantly. One-time setup, delivered the same day, on the business's own WhatsApp number. An optional low monthly care plan keeps it hosted, monitored and improving.
+
+Akra AI is not the official WhatsApp Business API and requires no Meta Business API approval or per-message fees. It connects to a business's existing WhatsApp as a linked device.
+
+## Key facts
+
+- Positioning: never miss another job call — an AI receptionist for home services & trades.
+- Pricing (India): one-time setup ₹6,000 (Starter / Call Rescue), ₹10,000 (Pro / Job Desk), ₹15,000 (Premium / Always-On Desk).
+- Monthly care plan (optional): ₹2,000–₹4,000/mo; voice receptionist add-on from ₹7,999/mo.
+- Global: one-time setup from $199 (US/global), £179 (UK). Prices shown in local currency.
+- Delivery: same day (4–12 hours) after a 10-minute onboarding chat.
+- Guarantee: 7-day proof guarantee — if it doesn't do what was agreed, Akra fixes it free or refunds the setup.
+- Works on the business's existing WhatsApp number; multi-language; replies only (no cold spam).
+
+## Pages
+
+- [Home](https://whatsapp-ai-kit.vercel.app/): what Akra AI does, how it works and pricing.
+- [Services & Pricing](/offer): the assistant, voice add-on, booking, reminders and follow-ups.
+- [Live demo](/demo): an interactive, industry-specific chat demo of the assistant.
+
+## Contact
+
+- WhatsApp: https://wa.me/919717745568

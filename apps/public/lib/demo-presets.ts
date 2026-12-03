@@ -47,6 +47,21 @@ const IN: DemoPreset[] = [
     handoff: 'Theek hai! 🔧 Aapki detail note ho gayi. Hamari team 15 minute mein slot confirm kar degi.',
   },
   {
+    id: 'electrician',
+    label: 'Electrician',
+    emoji: '⚡',
+    business: 'Verma Electricals',
+    greeting: 'Namaste! Verma Electricals se baat kar rahe hain ⚡ Main aapki problem note kar leta hoon.',
+    intro: 'Bas 3 quick sawaal, phir main aapka visit slot set kar deta hoon:',
+    fields: [
+      { key: 'issue', label: 'Problem', question: 'Kya problem hai?', type: 'choice', options: ['Bijli nahi aa rahi', 'Short circuit / spark', 'Fan / light fitting', 'Wiring / MCB upgrade', 'Inverter / stabilizer', 'Other'] },
+      { key: 'when', label: 'Timing', question: 'Kab aana convenient hoga?', type: 'choice', options: ['Abhi (emergency)', 'Aaj', 'Kal', 'Iss hafte'] },
+      { key: 'area', label: 'Area', question: 'Aapka area / address?', type: 'text' },
+      { key: 'name', label: 'Name', question: 'Aapka shubh naam?', type: 'text' },
+    ],
+    handoff: 'Theek hai! ⚡ Aapki detail note ho gayi. Hamari team 15 minute mein slot confirm kar degi.',
+  },
+  {
     id: 'dental',
     label: 'Dental Clinic',
     emoji: '🦷',
